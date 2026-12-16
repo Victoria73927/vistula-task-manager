@@ -34,3 +34,29 @@ button[type=submit] { background: var(--accent); border-color: var(--accent); co
 .delete-task { color: var(--err); }
 footer { margin-top: 2rem; }
 a { color: var(--accent); }
+.task-item {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+#task-colour {
+    width: 60px;
+    height: 40px;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+.task-title {
+    color: #222;
+}
+
+.task-description {
+    color: #333;
+}
+
+.task-status {
+    color: #333;
+}
